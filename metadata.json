@@ -1,0 +1,8 @@
+{
+  "name": "TerraNode — Smart Agriculture AI",
+  "description": "Système agricole intelligent avec capteurs ESP32, modèle Random Forest et pilotage d'irrigation automatique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
